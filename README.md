@@ -36,15 +36,7 @@ My stack also includes **ECMAScript (ES6+)**, **SQL**, and **REST APIs**.
 
 ---
 
-### 🚀 Projects
 
-- 🏢 **Company Web** — a corporate website for an ERP company with Solutions, Services, and Customers pages, built with HTML and CSS and designed with a clean, professional blue look.
-- 🖥️ **Admin Dashboard & E-Commerce Apps** — React admin dashboard, e-commerce and task management applications, and a Next.js web application.
-- 🔌 **RESTful APIs** — Node.js APIs covering CRUD operations, file management, and authentication & authorization.
-- 🗄️ **Database Systems** — student, e-commerce, and bank management database designs with MySQL, PostgreSQL, and MongoDB.
-- 📊 **ERP System** — a complete ERP built with React/Next.js, TypeScript, Node.js/NestJS, and PostgreSQL or MongoDB, covering login, customers, products, inventory, and invoices, growing module by module.
-
----
 
 ### 👋 Let's Connect!
 
