@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="Mohamed Sobhy — Aspiring Full-Stack Developer" width="100%">
+</p>
+
 📍 Based in Egypt &nbsp;|&nbsp; 💡 Passionate about building clean, professional web applications
 
 **Full-Stack Development | React & Next.js | Node.js & NestJS | Databases**
